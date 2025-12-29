@@ -112,6 +112,14 @@ Instead, it serves as a diagnostic tool to:
 The score is designed to be directionally correct, interpretable, and actionable rather than mathematically optimal.
 
 
+## Metric Computation (SQL)
+
+Seller risk metrics are computed using SQL at a seller-month grain.
+Separate queries are used to compute operational performance (late delivery rate) and customer dissatisfaction signals (negative review rate), which are then combined into a composite seller risk score.
+
+All metrics are explicitly defined and computed using aggregations and joins that mirror production-grade analytics workflows.
+
+
 
 
 
