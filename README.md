@@ -62,6 +62,55 @@ This allows the analysis to capture trends over time while maintaining sufficien
 
 Event-level data is aggregated carefully to avoid double-counting revenue or inflating risk metrics.
 
+## Seller Risk Framework
+
+Seller risk is defined as the likelihood that a seller negatively impacts customer trust or marketplace health through poor fulfillment performance or customer dissatisfaction.
+
+Rather than relying on a single signal, seller risk is modeled as a composite of multiple operational indicators that reflect different failure modes.
+
+
+### Risk Components
+
+The seller risk score is composed of the following components:
+
+- **Late Delivery Rate**
+  - Percentage of orders delivered after the estimated delivery date
+  - Proxy for fulfillment reliability and logistics issues
+
+- **Negative Review Rate**
+  - Percentage of reviews with low ratings (e.g., 1–2 stars)
+  - Proxy for customer dissatisfaction and trust erosion
+
+- **Order Volume**
+  - Total number of orders fulfilled by the seller
+  - Used as a weighting factor to account for impact scale
+
+These components are intentionally chosen for interpretability, operational relevance, and availability in standard marketplace data.
+
+
+### Composite Seller Risk Score
+
+A composite seller risk score is constructed by combining normalized risk components:
+
+- Late Delivery Rate
+- Negative Review Rate
+
+The score is weighted by order volume to prioritize sellers whose issues have the highest customer and revenue impact.
+
+The objective of the composite score is not to produce a perfect ranking, but to provide a consistent and explainable basis for prioritizing operational intervention.
+
+
+### Interpretation & Limitations
+
+The seller risk score is not intended to be a predictive model or a punitive enforcement mechanism.
+Instead, it serves as a diagnostic tool to:
+
+- Identify concentration of operational risk
+- Support prioritization of seller reviews or audits
+- Inform policy, logistics, or seller enablement initiatives
+
+The score is designed to be directionally correct, interpretable, and actionable rather than mathematically optimal.
+
 
 
 
