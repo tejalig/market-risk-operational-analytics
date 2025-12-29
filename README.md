@@ -168,6 +168,11 @@ Priority should be given to sellers with:
 This approach balances risk reduction with revenue protection and minimizes unnecessary friction for the majority of compliant sellers.
 
 
+## Conclusion
+
+This project demonstrates an end-to-end analytics workflow, from ambiguous problem framing and metric design to SQL-based analysis and executive decision-making.
+
+The focus is intentionally placed on interpretability, actionability, and business trade-offs rather than tooling or infrastructure, reflecting how analytics is used in real-world marketplace environments.
 
 
 
