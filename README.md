@@ -119,6 +119,58 @@ Separate queries are used to compute operational performance (late delivery rate
 
 All metrics are explicitly defined and computed using aggregations and joins that mirror production-grade analytics workflows.
 
+## Key Insights
+
+Analysis of seller-level risk metrics reveals a strong concentration of operational risk within a relatively small subset of sellers.
+
+Key observations include:
+
+- Seller risk is highly skewed, with a minority of sellers accounting for a disproportionate share of late deliveries and negative reviews.
+- Late delivery performance is a stronger and more consistent driver of seller risk than negative reviews, indicating that logistics and fulfillment issues are a primary contributor to customer dissatisfaction.
+- High-risk sellers tend to combine moderate-to-high order volume with poor operational reliability, amplifying their impact on customer trust and revenue.
+
+
+### Risk Concentration Analysis
+
+Seller risk follows a Pareto-like distribution:
+- Approximately the top 10–15% of sellers contribute to a majority of observed customer risk signals.
+- The long tail of sellers exhibits relatively low and stable risk, suggesting that broad enforcement actions would be inefficient.
+
+This concentration suggests that targeted interventions focused on high-risk sellers are likely to deliver significantly higher return on effort compared to platform-wide changes.
+
+
+## Decision Simulation
+
+To translate metrics into action, the following intervention scenarios were evaluated conceptually:
+
+### Scenario 1: Target Top-Risk Sellers
+- Focus enforcement, audits, or enablement on the top 10% of sellers by composite risk score
+- Expected outcome: Disproportionate reduction in late deliveries and customer complaints with limited impact on overall marketplace revenue
+
+### Scenario 2: Platform-Wide Policy Tightening
+- Apply stricter delivery or review standards uniformly across all sellers
+- Expected outcome: Modest risk reduction but higher operational cost and increased friction for low-risk sellers
+
+### Scenario 3: Logistics-Focused Intervention
+- Prioritize logistics improvements or carrier changes for sellers with high late delivery rates
+- Expected outcome: Direct reduction in the primary driver of seller risk without punitive enforcement actions
+
+
+## Recommendation
+
+Based on the analysis, the recommended approach is a targeted intervention strategy focused on the highest-risk sellers.
+
+Priority should be given to sellers with:
+- Consistently high late delivery rates
+- Moderate-to-high order volume
+- Repeated negative customer feedback
+
+This approach balances risk reduction with revenue protection and minimizes unnecessary friction for the majority of compliant sellers.
+
+
+
+
+
 
 
 
