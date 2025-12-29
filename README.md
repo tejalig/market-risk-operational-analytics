@@ -42,6 +42,8 @@ Key tables used:
 - Reviews: customer satisfaction and complaint signals
 - Payments: order value and payment methods
 
+Raw data files are not included in this repository; see `data/README.md` for dataset structure and sourcing details.
+
 
 ## Core Business Entities
 
